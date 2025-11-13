@@ -8,7 +8,7 @@
 // void main() {
 //   var ctr = 1;
 //   var maxCtr = 5;
-//   print("SETEC - Dart while loop");
+//   print("RUPP - Dart while loop");
 //   while (ctr <= maxCtr) {
 //     print(ctr);
 //     ctr = ctr + 1;
@@ -27,7 +27,7 @@
 
 // void main() {
 //   var count = 0;
-//   print("SETEC - Dart break Statement");
+//   print("RUPP - Dart break Statement");
 //   while (count <= 10) {
 //     count = count + 1;
 //     if (count == 5) {
@@ -40,7 +40,7 @@
 
 void main() {
   var ctr = 0;
-  print("SETEC - Dart Continue Statement");
+  print("RUPP - Dart Continue Statement");
   while (ctr < 10) {
     ctr = ctr + 1;
     if (ctr == 5) {
